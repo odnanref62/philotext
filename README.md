@@ -83,8 +83,9 @@ uvicorn servidor:app --host 127.0.0.1 --port 8001
 # abre http://127.0.0.1:8001
 ```
 
-El panel derecho es el **asistente DeepSeek**. Escribe o usa los botones
-*Explicar selección* / *Etimología de la selección* / *Revisar análisis*. Este último
+Una vez lanzado en el terminal, si no se abre directamente en el navegador, basta con copiar 
+directamente la dirección. El panel derecho es el **asistente DeepSeek**. Escribe o usa los
+botones *Explicar selección* / *Etimología de la selección* / *Revisar análisis*. Este último
 envía el **análisis morfosintáctico** como contexto; la IA devuelve un bloque JSON
 de marcas que se dibujan sobre el editor (pasa el ratón por encima para ver la nota).
 
