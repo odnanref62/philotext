@@ -1,0 +1,16 @@
+# Entorno Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node / frontend (dependencias)
+editor/node_modules/
+
+# Secretos
+.env
+
+# Artefactos generados en tiempo de ejecución
+mapa_conceptual.graphml
+mapa_conceptual.json
+mapa_conceptual.png
+ejemplo_don_quijote.tei

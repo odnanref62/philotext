@@ -1,0 +1,14 @@
+# Fase 0-1 — dependencias del procesador filológico
+# Instalar con: uv pip install -r requirements.txt   (o: pip install -r requirements.txt)
+# Los modelos spaCy se instalan aparte (ver README): bash setup_models.sh
+
+spacy>=3.8,<4
+nltk>=3.8
+jupyterlab>=4.0
+pandas>=2.0
+ipykernel>=6.0
+networkx>=3.0
+matplotlib>=3.8
+fastapi>=0.100
+uvicorn>=0.30
+httpx>=0.27

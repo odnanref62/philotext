@@ -1,0 +1,8 @@
+.venv/
+editor/node_modules/
+.git/
+.env
+__pycache__/
+*.pyc
+mapa_conceptual.*
+ejemplo_don_quijote.tei
