@@ -10,7 +10,7 @@ currículum.
 
 ## Autores
 
-Fernando Martínez de Carnero Calzada (deepGnome)
+Fernando Martínez de Carnero Calzada
 
 ## Resumen (español)
 
