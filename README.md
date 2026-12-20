@@ -167,3 +167,18 @@ git push -u origin main
 > necesitan Node/npm; solo Python (instalador) o Docker. Si editas
 > `editor/app.js`, recompila con `cd editor && npx esbuild app.js --bundle
 > --format=iife --outfile=bundle.js` y vuelve a subir el cambio.
+
+## Citar / difusión académica
+
+El software es citable como producto de investigación. Los metadatos completos
+(resumen ES/EN, palabras clave y cita) están en [METADATOS.md](METADATOS.md) y la
+cita estructurada en [CITATION.cff](CITATION.cff).
+
+Cita sugerida (APA):
+
+> Martínez de Carnero Calzada, F. (2026). *philotext: procesador filológico con
+> asistencia de IA* (v0.1.0) [Software]. https://github.com/odnanref62/philotext
+
+Para obtener un **DOI** (recomendado): conecta el repositorio a
+[Zenodo](https://zenodo.org) y publica una *release*; Zenodo la archiva y asigna
+el DOI, que luego referencias en ORCID, IRIS, ResearchGate y el CV.
