@@ -42,9 +42,9 @@ linguistic and philological studies.
 ## Cómo citar (APA)
 
 > Martínez de Carnero Calzada, F. (2026). *philotext: procesador filológico con
-> asistencia de IA* (v0.1.0) [Software]. https://github.com/odnanref62/philotext
+> asistencia de IA* (v0.1.0) [Software]. https://doi.org/10.5281/zenodo.25459525
 
 ## URL / DOI
 
 - **Repositorio**: https://github.com/odnanref62/philotext
-- **DOI**: *(pendiente — conecta el repositorio a Zenodo para obtenerlo automáticamente)*
+- **DOI**: https://doi.org/10.5281/zenodo.25459525

@@ -177,8 +177,9 @@ cita estructurada en [CITATION.cff](CITATION.cff).
 Cita sugerida (APA):
 
 > Martínez de Carnero Calzada, F. (2026). *philotext: procesador filológico con
-> asistencia de IA* (v0.1.0) [Software]. https://github.com/odnanref62/philotext
+> asistencia de IA* (v0.1.0) [Software]. https://doi.org/10.5281/zenodo.25459525
 
-Para obtener un **DOI** (recomendado): conecta el repositorio a
-[Zenodo](https://zenodo.org) y publica una *release*; Zenodo la archiva y asigna
-el DOI, que luego referencias en ORCID, IRIS, ResearchGate y el CV.
+**DOI:** https://doi.org/10.5281/zenodo.25459525
+
+*(Conecta el repositorio a Zenodo para que las próximas versiones obtengan su
+DOI automáticamente al publicar una release.)*
