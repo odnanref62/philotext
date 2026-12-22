@@ -21,7 +21,7 @@ para dialogar con NLTK, spaCy, n-gramas, mapas conceptuales y, ahora, un
 - **Editor** (ProseMirror + FastAPI) con **asistente IA** (chat con DeepSeek: explicar selección, etimología, revisar análisis, normalizar variantes, resumir y aparato crítico) e **interfaz en 8 idiomas** (es/it/en/fr/de/pt/pl/ru).
 - **Persistencia y edición viva**: abrir (.txt/.tei) y guardar (TEI/TXT), y re-anotación automática al editar (con debounce).
 - **Mapa conceptual interactivo** (cytoscape.js): nodos por lema, aristas por coocurrencia, arrastrable y con detalle al pulsar.
-- **Capa de normalización histórica** (`normalizacion.py`): correcciones curadas de lema/POS para formas arcaicas (rocín→NOUN, Ojczyzno→NOUN…), marcadas en el editor.
+- **Capa de normalización histórica** (`normalizacion.py`): correcciones curadas de lema/POS para formas arcaicas (dalle→VERB, Ojczyzno→NOUN…), marcadas en el editor.
 - **Exportación HTML/PDF**: documento anotado autocontenido (colores, lemas, correcciones y leyenda), imprimible a PDF.
 
 ## Estructura
